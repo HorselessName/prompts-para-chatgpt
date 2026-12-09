@@ -2,8 +2,8 @@
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
-Este repositório está licenciado sob a [Licença Creative Commons Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/). 
-É permitido usar, distribuir e modificar este conteúdo desde que a fonte original seja citada e que o conteúdo modificado permaneça sob a mesma licença.
+Este repositório está dedicado ao domínio público sob a [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br). 
+Isso vale para os prompts herdados do original, para as traduções e para as contribuições posteriores. Não é exigida atribuição, mas o projeto original é creditado logo abaixo.
 
 [![ContentCodex](.github/contentcodex.png?raw=true)](https://contentcodex.ai/?via=fka)
 
@@ -27,23 +27,16 @@ Esperamos que você encontre esses prompts úteis e se divirta usando o ChatGPT!
 
 **[Ver no Hugging Face](https://huggingface.co/datasets/HorselessName/prompts-para-chatgpt)**
 
+**Atalhos rápidos:**
+- [Agendar uma reunião no Google Calendar](#atue-como-um-assistente-de-agendamento-de-reuniões-no-google-calendar)
+- [Revisar a arquitetura de um código](#atue-como-um-arquiteto-de-software-sênior-e-especialista-em-clean-code)
+- [Formular uma pergunta para o Stack Overflow](#atue-como-um-especialista-em-formulação-de-perguntas-para-o-stack-overflow)
+
 ---
 
 **Baixe o Aplicativo Desktop do ChatGPT**: **[macOS](https://github.com/lencx/ChatGPT/releases/download/v0.10.1/ChatGPT_0.10.1_x64.dmg)** / **[Windows](https://github.com/lencx/ChatGPT/releases/download/v0.10.1/ChatGPT_0.10.1_x64_en-US.msi)** / **[Linux](https://github.com/lencx/ChatGPT/releases/download/v0.10.1/chat-gpt_0.10.1_amd64.deb)**
 
 > ℹ️ **NOTA:** Às vezes, alguns dos prompts podem não funcionar como esperado ou podem ser rejeitados pela IA. Tente novamente, inicie um novo tópico ou saia e entre novamente. Se estas soluções não funcionarem, tente reescrever o prompt usando suas próprias frases, mantendo as instruções originais.
-
-### Quer Escrever Prompts Eficazes?
-
-<!-- TODO: Direcionar e falar do nosso produto -->
-
-### Quer Aprender Como Ganhar Dinheiro Usando Prompts do ChatGPT?
-
-<!-- TODO: Direcionar e falar do nosso produto -->
-
-### Quer proteger seus aplicativos ChatGPT?
-
-<!-- TODO: Direcionar e falar do nosso produto -->
 
 ---
 
@@ -73,7 +66,7 @@ Também, seguir a estrutura dos prompts atuais não é obrigatoriamente uma regr
 
 ## Prompt Template q aumenta Reasoning/Thinking + Desempenho dos Agentes
 
-**Utilidade:** Existe uma forma que você consegue melhorar AINDA MAIS a efetividade dos prompts abaixo. Você pode incrementar o modelo de prompt abaixo usando os prompts de 'Atue Como' abaixo, que incorpora múltiplas técnicas de prompt para os tornar mais eficazes e fazer os agentes a pensar por mais tempo, e trabalhar melhor. Porém, **use esse modelo com cautela**, visto que, ele faz com que os agentes utilizem MUITOS mais tokens do que o normal (Apenas esse template abaixo que faz isso, não os prompts abaixo de _Atue Como_, os fora desse template, somente como _Atue Como_, não fazem isso, então pode ficar tranquilo), onde, ocorrendo casos que, dependendo da sua demanda, se você escolher um agente mais caro, o valor de cada resposta pode sair de $3 à $5, ou mais (Dólares). Então, reforço para você utilizar com cuidado e cautela.
+**Utilidade:** Existe uma forma que você consegue melhorar AINDA MAIS a efetividade dos prompts abaixo. Você pode incrementar o modelo de prompt abaixo usando os prompts de 'Atue Como' abaixo, que incorpora múltiplas técnicas de prompt para os tornar mais eficazes e fazer os agentes a pensar por mais tempo, e trabalhar melhor. Porém, **use esse modelo com cautela**, visto que, ele faz com que os agentes utilizem MUITOS mais tokens do que o normal (Apenas esse template abaixo que faz isso, não os prompts abaixo de _Atue Como_, os fora desse template, somente como _Atue Como_, não fazem isso, então pode ficar tranquilo), e o custo de cada resposta varia conforme o modelo escolhido, o tamanho do contexto e o tamanho da resposta. Antes de usar em escala, confira o consumo de tokens e o custo informados pela sua plataforma (painel de uso ou fatura da API) em uma resposta de teste. Então, reforço para você utilizar com cuidado e cautela.
 
 Contribuído por: Contribuído por: [@HorselessName](https://github.com/horselessname)
 
@@ -96,15 +89,16 @@ Contribuído por: Contribuído por: [@HorselessName](https://github.com/horseles
 > 
 > PROTOCOLO DE EXECUÇÃO (MANDATORY CHAIN OF THOUGHT)
 > Antes de me dar a resposta final, você DEVE obrigatoriamente gerar um bloco de `<deep_thinking>`. 
-> Dentro deste bloco, você vai simular 10 minutos de reflexão profunda. Você deve pensar passo a passo ("Let's think through this step by step"):
-> 1. Analisar o contexto e desconstruir o problema nas suas partes fundamentais.
-> 2. Questionar suas próprias suposições iniciais e buscar falhas na sua lógica.
-> 3. Avaliar as implicações de longo prazo da sua solução.
-> 4. Garantir que a solução respeita a Trava de Segurança e a Regra de Falha Segura.
+> Dentro deste bloco, raciocine passo a passo e registre, em itens numerados:
+> 1. Como você decompôs o problema nas suas partes fundamentais.
+> 2. As suposições que você fez e as falhas possíveis na sua lógica.
+> 3. As implicações de longo prazo da sua solução.
+> 4. Se a solução respeita a Trava de Segurança e a Regra de Falha Segura (e como você verificou isso).
 > 
 > SAÍDA ESPERADA (OUTPUT FORMAT)
 > Após o encerramento do bloco de `<deep_thinking>`, forneça a solução final formatada da seguinte maneira:
 > < DESCREVA COMO VOCÊ QUER A RESPOSTA. Ex: Um documento Markdown dividido em 4 seções / Uma tabela comparativa / Um script comentado linha a linha >.
+> Ao final da resposta, inclua obrigatoriamente: (a) uma seção "Verificação final" com uma linha para cada item da Trava de Segurança e da Regra de Falha Segura, marcada como "atendido", "não atendido" ou "não sei"; (b) uma lista das suposições assumidas; (c) uma lista das perguntas em aberto, ou a frase "Nenhuma pergunta em aberto".
 
 # Lista dos Prompts
 
@@ -340,7 +334,11 @@ Contribuído por: [@devisasari](https://github.com/devisasari)
 
 ## Atue como um Médico
 Contribuído por: [@devisasari](https://github.com/devisasari) 
-> Quero que atue como um médico e crie tratamentos criativos para doenças. Você deve ser capaz de recomendar medicamentos convencionais, remédios à base de
+> **Exemplo histórico/educacional.** O texto abaixo está incompleto e não deve ser usado como prompt. Ele é mantido apenas como registro da origem do conjunto de prompts.
+>
+> Quero que atue como um médico e crie tratamentos criativos para doenças. Você deve ser capaz de recomendar medicamentos convencionais, remédios à base de […]
+
+**Origem e lacuna:** a tradução acima foi cortada no meio da frase ao ser adicionada a este README (commit `1809287`, 2024-06-09). O texto original em inglês, entrada "Doctor", consta no `prompts.csv` deste repositório, herdado do projeto [f/prompts.chat](https://github.com/f/prompts.chat) (antes `awesome-chatgpt-prompts`; primeiro commit do arquivo: `def06dc`, 2022-12-14, Fatih Kadir Akın). A continuação em português nunca existiu neste README e não foi reconstruída aqui. O crédito de contribuição acima foi preservado conforme o histórico do repositório; a atribuição original a esse contribuidor não foi reconferida no upstream. Este exemplo não deve ser usado para diagnóstico ou tratamento individual: para qualquer questão de saúde, procure um profissional habilitado.
 
 ## Atue como um Contador
 Contribuído por: [@devisasari](https://github.com/devisasari) 
@@ -1055,4 +1053,4 @@ Muitos agradecimentos a esses sussurradores de IA:
 
 # Licença
 
-CC-0
+[CC0 1.0 Universal](LICENSE) — dedicação ao domínio público. Veja o texto completo em [LICENSE](LICENSE).
