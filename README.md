@@ -1,6 +1,33 @@
-<p align="center"><h1>🧠 Prompts para o ChatGPT Incríveis!</h1></p>
+# Prompts para o ChatGPT em português brasileiro
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+
+Escolha uma tarefa, copie o modelo e adapte os campos entre colchetes. Há exemplos prontos de revisão de código, perguntas técnicas e agendamento de reuniões; funcionam no ChatGPT e, em geral, também no Gemini e no Claude.
+
+| Tarefa | Modelo | O que informar |
+| --- | --- | --- |
+| Revisar e refatorar código | [Arquiteto de Software Sênior e Clean Code](#atue-como-um-arquiteto-de-software-sênior-e-especialista-em-clean-code) | O código, o objetivo da refatoração e requisitos específicos |
+| Formular uma pergunta técnica | [Perguntas para o Stack Overflow](#atue-como-um-especialista-em-formulação-de-perguntas-para-o-stack-overflow) | A descrição do problema (a pergunta sai em inglês) |
+| Agendar uma reunião | [Assistente de Agendamento no Google Calendar](#atue-como-um-assistente-de-agendamento-de-reuniões-no-google-calendar) | Ação, título, participantes, pauta, duração, período e fuso horário |
+
+**Exemplo de entrada** para o modelo de agenda, preenchida após colar o prompt:
+
+```text
+Ação: apenas sugerir horários
+Título: Alinhamento do projeto
+Participantes obrigatórios: ana@exemplo.com.br e eu
+Assunto e pauta: revisar o cronograma do próximo mês
+Duração mínima: 45 minutos
+Período de busca: próximas duas semanas
+Fuso horário: America/Sao_Paulo
+Se você não conseguir acessar as agendas, diga qual disponibilidade devo informar.
+```
+
+**[Ver no GitHub](https://github.com/HorselessName/prompts-para-chatgpt)** · **[Ver no Hugging Face](https://huggingface.co/datasets/HorselessName/prompts-para-chatgpt)** · [Adicionar um prompt](https://github.com/HorselessName/prompts-para-chatgpt/edit/main/README.md) ([guia de contribuição](CONTRIBUTING.md))
+
+> ℹ️ **NOTA:** Às vezes, alguns dos prompts podem não funcionar como esperado ou podem ser rejeitados pela IA. Tente novamente, inicie um novo tópico ou saia e entre novamente. Se estas soluções não funcionarem, tente reescrever o prompt usando suas próprias frases, mantendo as instruções originais.
+
+## Origem e licença
 
 Este repositório está dedicado ao domínio público sob a [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br). 
 Isso vale para os prompts herdados do original, para as traduções e para as contribuições posteriores. Não é exigida atribuição, mas o projeto original é creditado logo abaixo.
@@ -10,54 +37,11 @@ Isso vale para os prompts herdados do original, para as traduções e para as co
 O conteúdo deste repositório foi adaptado e traduzido do original, disponível em: [https://github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts).
 Sendo este também um projeto de código aberto.
 
----
-
-Bem-vindo ao repositório "Prompts para o ChatGPT Incríveis"! Esta é uma coleção de exemplos de prompts que podem ser usados com o modelo ChatGPT.
-
-O modelo [ChatGPT](https://chat.openai.com/chat) é um grande modelo de linguagem treinado pela [OpenAI](https://openai.com) capaz de gerar texto com qualidade humana. 
-Ao fornecer um prompt, ele pode gerar respostas que continuam a conversa ou expandem o prompt fornecido.
-
-Neste repositório, você encontrará uma variedade de prompts que podem ser usados com o ChatGPT. Encorajamos você a [adicionar seus próprios prompts](https://github.com/HorselessName/prompts-para-chatgpt/edit/main/README.md) à lista e a usar o ChatGPT para gerar novos prompts também.
-
-Para começar, simplesmente clone este repositório e use os prompts no arquivo README.md como entrada para o ChatGPT. Você também pode usar os prompts deste arquivo como inspiração para criar os seus próprios.
-
-Esperamos que você encontre esses prompts úteis e se divirta usando o ChatGPT!
-
-**[Ver no GitHub](https://github.com/HorselessName/prompts-para-chatgpt)**
-
-**[Ver no Hugging Face](https://huggingface.co/datasets/HorselessName/prompts-para-chatgpt)**
-
-**Atalhos rápidos:**
-- [Agendar uma reunião no Google Calendar](#atue-como-um-assistente-de-agendamento-de-reuniões-no-google-calendar)
-- [Revisar a arquitetura de um código](#atue-como-um-arquiteto-de-software-sênior-e-especialista-em-clean-code)
-- [Formular uma pergunta para o Stack Overflow](#atue-como-um-especialista-em-formulação-de-perguntas-para-o-stack-overflow)
-
----
-
 **Baixe o Aplicativo Desktop do ChatGPT**: **[macOS](https://github.com/lencx/ChatGPT/releases/download/v0.10.1/ChatGPT_0.10.1_x64.dmg)** / **[Windows](https://github.com/lencx/ChatGPT/releases/download/v0.10.1/ChatGPT_0.10.1_x64_en-US.msi)** / **[Linux](https://github.com/lencx/ChatGPT/releases/download/v0.10.1/chat-gpt_0.10.1_amd64.deb)**
 
-> ℹ️ **NOTA:** Às vezes, alguns dos prompts podem não funcionar como esperado ou podem ser rejeitados pela IA. Tente novamente, inicie um novo tópico ou saia e entre novamente. Se estas soluções não funcionarem, tente reescrever o prompt usando suas próprias frases, mantendo as instruções originais.
-
 ---
 
-### Aplicativos para Usuários Avançados e Fluentes em Inglês
-
-Para usuários avançados e fluentes em inglês, oferecemos links para recursos valiosos que expandem a utilidade dos prompts de ChatGPT abaixo. 
-Ambos os projetos utilizam o `dataset` original não traduzido, disponível em [https://github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts).
-
-1. **Aplicativo Desktop Não Oficial de ChatGPT**: Este projeto de código aberto oferece uma maneira conveniente de acessar e usar os prompts do repositório não traduzido mencionado, diretamente do seu desktop.
-O aplicativo permite importar todos os prompts e usá-los com comandos como `/linux_terminal`. Formas de Utilizar estão disponíveis em: [GitHub @lencx](https://github.com/lencx/ChatGPT).
-
-   ![Screenshot do Aplicativo](https://user-images.githubusercontent.com/196477/208471439-877c2bcf-93ec-4ad9-9cb0-7e4ed7b1756a.png)
-
-1. **Gerador de Prompts de ChatGPT**: Criado por Merve Noyan, este aplicativo permite aos usuários gerar prompts personalizados conforme a persona desejada. 
-O aplicativo utiliza este repositório como seu conjunto de dados de treinamento, garantindo prompts de alta qualidade e relevância. Experimente aqui: [Hugging Face](https://huggingface.co/spaces/merve/ChatGPT-prompt-generator).
-
-Esses aplicativos são ideais para aqueles que buscam explorar ao máximo o potencial dos prompts de ChatGPT, porém não estão traduzidos e requerem conhecimentos avançados de tecnologia para serem utilizados de forma performática.
-
----
-
-# Prompts para Agentes de IA
+## Prompts para Agentes de IA
 
 Alguns prompts contém exemplos para você entender como adaptar os demais prompts, além deles mesmos, a seu favor e facilitar
 as suas utilizações. Esses prompts funcionam para diversos agentes, como, ChatGPT, Gemini, Claude e etc. Eles não são exclusivos e limitados apenas ao ChatGPT.
@@ -100,7 +84,7 @@ Contribuído por: Contribuído por: [@HorselessName](https://github.com/horseles
 > < DESCREVA COMO VOCÊ QUER A RESPOSTA. Ex: Um documento Markdown dividido em 4 seções / Uma tabela comparativa / Um script comentado linha a linha >.
 > Ao final da resposta, inclua obrigatoriamente: (a) uma seção "Verificação final" com uma linha para cada item da Trava de Segurança e da Regra de Falha Segura, marcada como "atendido", "não atendido" ou "não sei"; (b) uma lista das suposições assumidas; (c) uma lista das perguntas em aberto, ou a frase "Nenhuma pergunta em aberto".
 
-# Lista dos Prompts
+## Lista dos Prompts
 
 A lista dos prompts abaixo todos utilizam a técnica do "Atue Como", e servem como referência e base para poder ajudar você em sua área de atuação.
 Sinta-se livre para incrementar ele, melhorar e deixar ele mais assertivo, em casos em que o prompt está falando alguma informação errada.
@@ -1039,7 +1023,7 @@ Contribuído por: [@HorselessName](https://github.com/HorselessName)
 >
 > Ao finalizar, informe a data, o horário de início e término, a duração, o fuso, os participantes, a menor margem anterior e posterior verificadas e a situação do Google Meet. Quando houver alteração, confirme o evento atualizado mediante nova leitura. Não confunda convite enviado com presença confirmada. Se não houver acesso ao Google Calendar, entregue apenas sugestões claramente identificadas como não verificadas.
 
-# O que Falar depois do Atue Como
+## O que Falar depois do Atue Como
 
 Após finalizar o seu prompt de "Atue Como", pode dar as instruções que você precisa para o ChatGPT, dizendo algo como "Instrução Inicial: < Suas Instruções Aqui >".
 
@@ -1051,6 +1035,10 @@ Muitos agradecimentos a esses sussurradores de IA:
   <img src="https://contrib.rocks/image?repo=f/awesome-chatgpt-prompts" />
 </a>
 
-# Licença
+## Licença
 
 [CC0 1.0 Universal](LICENSE) — dedicação ao domínio público. Veja o texto completo em [LICENSE](LICENSE).
+
+## Recursos externos
+
+Aplicativos de terceiros e outros recursos, a maioria em inglês, estão em [docs/recursos.md](docs/recursos.md).
