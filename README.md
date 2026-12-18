@@ -27,6 +27,12 @@ Se você não conseguir acessar as agendas, diga qual disponibilidade devo infor
 
 > ℹ️ **NOTA:** Às vezes, alguns dos prompts podem não funcionar como esperado ou podem ser rejeitados pela IA. Tente novamente, inicie um novo tópico ou saia e entre novamente. Se estas soluções não funcionarem, tente reescrever o prompt usando suas próprias frases, mantendo as instruções originais.
 
+## Skills de engenharia de software para Claude Code e Codex
+
+Quer usar o [prompt de arquitetura e Clean Code](#atue-como-um-arquiteto-de-software-sênior-e-especialista-em-clean-code) no dia a dia? A [expansão Arquiteto e Artesão](agents_skills/README.md) organiza a revisão em duas etapas. O [Arquiteto](agents_skills/architect-preflight/SKILL.md) identifica quem depende da mudança e quais permissões precisam ser preservadas. O [Artesão](agents_skills/artisan-craftsman/SKILL.md) implementa o plano e verifica os contratos, os casos de acesso negado e o diff final.
+
+**[Instalar e testar](agents_skills/TUTORIAL_IMPLEMENTACAO.md)** · [Claude Code e Claude Projects](agents_skills/tutorials/TUTORIAL_CLAUDE.md) · [ChatGPT e Codex](agents_skills/tutorials/TUTORIAL_CHATGPT.md) · [CLAUDE.md](agents_skills/templates/CLAUDE.md) · [AGENTS.md](agents_skills/templates/AGENTS.md)
+
 ## Origem e licença
 
 Este repositório está dedicado ao domínio público sob a [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br). 
